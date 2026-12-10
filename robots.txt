@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://harshitharkhani9.github.io/india-helping-hands/sitemap.xml
