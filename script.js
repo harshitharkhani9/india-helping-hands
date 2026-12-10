@@ -99,8 +99,8 @@ const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matc
 const animate = hasGSAP && !reduceMotion;
 if (hasGSAP) gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
-let lang = "en";
-try { if (localStorage.getItem("ihh-lang") === "hi") lang = "hi"; } catch (e) {}
+let lang = "hi";   // default language: Hindi (a visitor's own choice is remembered)
+try { if (localStorage.getItem("ihh-lang") === "en") lang = "en"; } catch (e) {}
 
 /* ------------------------------------------------------------------
    Text splitting (for GSAP reveals)
@@ -163,7 +163,7 @@ langToggle.addEventListener("click", () => setLanguage(lang === "en" ? "hi" : "e
 /* ------------------------------------------------------------------
    Initial language + split
 ------------------------------------------------------------------- */
-if (lang === "hi") setLanguage("hi", true); else splitHeadings();
+setLanguage(lang, true);
 $("#year").textContent = new Date().getFullYear();
 
 /* ==================================================================
