@@ -96,7 +96,9 @@ const t = (key, vars = {}) => {
 const hasGSAP = typeof window.gsap !== "undefined";
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-const animate = hasGSAP && !reduceMotion;
+// Search-engine crawlers never click "Enter", so show them the content without the intro.
+const isBot = /bot|crawl|spider|slurp|lighthouse|bingpreview|facebookexternalhit|whatsapp|telegram|linkedin|embedly/i.test(navigator.userAgent);
+const animate = hasGSAP && !reduceMotion && !isBot;
 if (hasGSAP) gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
 let lang = "hi";   // default language: Hindi (a visitor's own choice is remembered)
@@ -181,6 +183,10 @@ const Music = {
   status: $("#musicStatus"),
 
   init() {
+    // Online copy (GitHub Pages etc.) has no mp3 → load YouTube straight away so the
+    // player is ready by the time the visitor clicks "Enter with music".
+    const online = location.protocol.startsWith("http") && !/^(localhost|127\.|192\.168\.|\[::1\])/.test(location.hostname);
+    if (online) { this.useYouTube(); return; }
     const a = new Audio();
     a.loop = true;
     a.preload = "auto";
@@ -226,7 +232,7 @@ const Music = {
 
   play() {
     this.userPaused = false;
-    if (this.mode === "file") {
+    if (this.mode === "file" && this.audio) {
       const pr = this.audio.play();
       if (pr && pr.catch) pr.catch(() => this.set(false));
     } else if (this.ytReady) {
@@ -236,7 +242,7 @@ const Music = {
 
   pause() {
     this.userPaused = true;
-    if (this.mode === "file") this.audio.pause();
+    if (this.mode === "file" && this.audio) this.audio.pause();
     else if (this.ytReady) { try { this.yt.pauseVideo(); } catch (e) {} }
     this.set(false);
   },
@@ -1172,4 +1178,4 @@ function refreshDynamicText() {
 setQuickAmount(501);
 syncCoAmounts();
 onScroll();
-runPreloader();
+if (isBot) enterSite(); else runPreloader();
