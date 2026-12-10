@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="India Helping Hands — seva for cows, elders, people in need and the sadhus of Girnar.">
+  <meta name="theme-color" content="#120c08">
+  <title>India Helping Hands — Seva for Cows, Elders and People</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23f0841f'/%3E%3Cpath d='M24 37S10 29 10 19c0-5 6-8 11-3l3 3 3-3c5-5 11-2 11 3 0 10-14 18-14 18Z' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-loading">
+
+  <!-- ================= PRELOADER ================= -->
+  <div class="preloader" id="preloader" aria-live="polite">
+    <div class="pre-inner">
+      <svg class="pre-lotus" viewBox="0 0 120 90" aria-hidden="true">
+        <path d="M60 10C48 26 46 44 60 66 74 44 72 26 60 10Z"/>
+        <path d="M60 66C44 58 30 46 26 28 40 30 54 42 60 66Z"/>
+        <path d="M60 66C76 58 90 46 94 28 80 30 66 42 60 66Z"/>
+        <path d="M60 66C40 66 20 58 8 46 26 42 46 50 60 66Z"/>
+        <path d="M60 66C80 66 100 58 112 46 94 42 74 50 60 66Z"/>
+        <path d="M24 76H96M38 84H82"/>
+      </svg>
+      <p class="pre-brand">India Helping Hands</p>
+      <p class="pre-sub" data-i18n="preSub">Seva · Shelter · Dignity</p>
+      <div class="pre-bar"><span id="preBar"></span></div>
+      <div class="pre-count"><span id="preCount">0</span>%</div>
+      <button class="pre-enter" id="preEnter" type="button" hidden>
+        <span class="pre-enter-ring" aria-hidden="true"></span>
+        <span data-i18n="preEnter">Enter with music</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+    </div>
+    <div class="pre-curtain" aria-hidden="true"></div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <div class="cursor is-hidden" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="India Helping Hands home">
+      <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 39S7 29 7 17.5C7 11 15 7.5 21 14l3 3 3-3c6-6.5 14-3 14 3.5C41 29 24 39 24 39Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M15 25h7l3-6 4 12 3-6h4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="brand-copy"><strong>India Helping Hands</strong><small>SEVA · SHELTER · DIGNITY</small></span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="Main">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#programs" data-i18n="navPrograms">Our seva</a>
+      <a href="#moments" data-i18n="navMoments">Moments</a>
+      <a href="#sadhus" data-i18n="navSadhus">Sadhus of Girnar</a>
+      <a href="#impact" data-i18n="navImpact">Impact</a>
+      <a href="#volunteer" data-i18n="navVolunteer">Volunteer</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" type="button">हिन्दी</button>
+      <button class="btn btn-primary btn-sm magnetic" type="button" data-open-checkout><span data-i18n="navCta">Donate</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11Z" fill="currentColor"/></svg></button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#programs" data-i18n="navPrograms">Our seva</a>
+      <a href="#moments" data-i18n="navMoments">Moments</a>
+      <a href="#sadhus" data-i18n="navSadhus">Sadhus of Girnar</a>
+      <a href="#impact" data-i18n="navImpact">Impact</a>
+      <a href="#volunteer" data-i18n="navVolunteer">Volunteer</a>
+      <a href="#donate" data-i18n="navDonate">Donate</a>
+    </nav>
+    <p class="mobile-menu-foot">hello@indiahelpinghands.org</p>
+  </div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/demo/girnar-1.jpg" alt="" class="hero-img">
+        <div class="hero-shade"></div>
+        <div class="hero-grain"></div>
+      </div>
+
+      <div class="hero-float" aria-hidden="true">
+        <figure class="float-card fc-1" data-depth="0.6"><img src="assets/sadhu-01.webp" alt=""></figure>
+        <figure class="float-card fc-2" data-depth="1.1"><img src="assets/demo/gaushala-1.jpg" alt=""></figure>
+        <figure class="float-card fc-3" data-depth="0.85"><img src="assets/demo/elder-3.jpg" alt=""></figure>
+      </div>
+
+      <div class="hero-content wrap">
+        <span class="pill pill-glass hero-pill"><span class="dot"></span><span data-i18n="heroEyebrow">A seva initiative from Gujarat, India</span></span>
+        <h1 class="hero-title" data-i18n="heroTitle" data-split>Care for every life, <em>with dignity.</em></h1>
+        <p class="hero-text" data-i18n="heroText">Gau seva in a gaushala, a loving home for elders, warm meals for people in need, and humble seva for the sadhus of Girnar — one heart, four paths.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg magnetic" type="button" data-open-checkout><span data-i18n="heroPrimary">Donate now</span><span class="btn-icon">↗</span></button>
+          <a class="btn btn-ghost btn-lg magnetic" href="#programs"><span data-i18n="heroSecondary">Explore our seva</span></a>
+        </div>
+        <div class="hero-stats">
+          <div><strong data-count="4">0</strong><span data-i18n="heroStat1">paths of seva</span></div>
+          <div><strong data-count="100" data-suffix="%">0</strong><span data-i18n="heroStat2">transparent reporting</span></div>
+          <div><strong data-count="365">0</strong><span data-i18n="heroStat3">days of care, planned</span></div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Gau Seva</span><i>✦</i><span>वृद्ध सेवा</span><i>✦</i><span>Anna Daan</span><i>✦</i><span>साधु सेवा</span><i>✦</i><span>Girnar</span><i>✦</i><span>सेवा परमो धर्मः</span><i>✦</i>
+        <span>Gau Seva</span><i>✦</i><span>वृद्ध सेवा</span><i>✦</i><span>Anna Daan</span><i>✦</i><span>साधु सेवा</span><i>✦</i><span>Girnar</span><i>✦</i><span>सेवा परमो धर्मः</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-left">
+          <span class="eyebrow" data-i18n="introEyebrow">01 — Who we are</span>
+          <p class="about-statement" data-i18n="introTitle" data-words>Small acts of seva can change a day, and a life. We stand beside those most often overlooked — animals without shelter, elders without family, and people without enough to eat.</p>
+          <div class="about-meta">
+            <p data-i18n="introText">Every programme begins with a plan, a budget and a promise to report honestly. Seva is not charity from above — it is standing shoulder to shoulder.</p>
+            <a class="link-arrow" href="#donate"><span data-i18n="introLink">Be part of the seva</span><span>→</span></a>
+          </div>
+        </div>
+        <div class="about-right">
+          <figure class="about-photo reveal-img">
+            <img src="assets/demo/diya.jpg" alt="A lit clay diya glowing in the dark" loading="lazy">
+          </figure>
+          <blockquote class="about-quote">
+            <span class="quote-mark">“</span>
+            <p data-i18n="quote">Seva is not only what we give. It is how we choose to stand beside one another.</p>
+            <cite>— India Helping Hands</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROGRAMMES ================= -->
+    <section class="programs section" id="programs">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="focusEyebrow">02 — Our seva</span>
+            <h2 data-i18n="focusTitle" data-split>Four paths of seva, <em>one shared heart.</em></h2>
+          </div>
+          <p data-i18n="focusText">Each path begins with a plan, a budget and a clear way to show results.</p>
+        </div>
+
+        <div class="program-grid">
+          <article class="program-card tilt">
+            <div class="program-img"><img src="assets/demo/gaushala-1.jpg" alt="Cows and calves resting in a gaushala shed" loading="lazy"></div>
+            <div class="program-body">
+              <span class="program-num">01</span>
+              <h3 data-i18n="card1Title">Gau Seva</h3>
+              <p data-i18n="card1Text">A safe shelter for cows and calves: fodder, clean water, shade and regular veterinary care.</p>
+              <button class="chip-btn" type="button" data-open-checkout data-cause="gau"><span data-i18n="cardGive">Give to this seva</span> →</button>
+            </div>
+          </article>
+          <article class="program-card tilt">
+            <div class="program-img"><img src="assets/demo/elder-1.jpg" alt="An elderly woman in a bright sari" loading="lazy"></div>
+            <div class="program-body">
+              <span class="program-num">02</span>
+              <h3 data-i18n="card2Title">Vrudhashram</h3>
+              <p data-i18n="card2Text">A dignified home for elders: shelter, nutritious meals, company, medicine and everyday support.</p>
+              <button class="chip-btn" type="button" data-open-checkout data-cause="elder"><span data-i18n="cardGive">Give to this seva</span> →</button>
+            </div>
+          </article>
+          <article class="program-card tilt">
+            <div class="program-img"><img src="assets/demo/langar-1.jpg" alt="Volunteers serving a community meal" loading="lazy"></div>
+            <div class="program-body">
+              <span class="program-num">03</span>
+              <h3 data-i18n="card3Title">Anna Seva</h3>
+              <p data-i18n="card3Text">Hot meals, winter clothing and essentials for people in need — given with respect and without discrimination.</p>
+              <button class="chip-btn" type="button" data-open-checkout data-cause="food"><span data-i18n="cardGive">Give to this seva</span> →</button>
+            </div>
+          </article>
+          <article class="program-card tilt">
+            <div class="program-img"><img src="assets/sadhu-04.jpg" alt="A seated sadhu wearing rudraksha beads" loading="lazy"></div>
+            <div class="program-body">
+              <span class="program-num">04</span>
+              <h3 data-i18n="card4Title">Sadhu Seva</h3>
+              <p data-i18n="card4Text">Food, warm blankets in winter and medical help for the sadhus of Girnar — always with consent.</p>
+              <button class="chip-btn" type="button" data-open-checkout data-cause="sadhu"><span data-i18n="cardGive">Give to this seva</span> →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NEW: MOMENTS (horizontal gallery) ================= -->
+    <section class="moments" id="moments">
+      <div class="moments-pin">
+        <div class="moments-intro">
+          <span class="eyebrow light" data-i18n="momentsEyebrow">03 — Moments of seva</span>
+          <h2 data-i18n="momentsTitle" data-split>Where seva <em>comes alive.</em></h2>
+          <p data-i18n="momentsText">A glimpse of the places and people our seva is meant for — from the gaushala to the steps of Girnar.</p>
+          <div class="moments-hint"><span data-i18n="momentsHint">Scroll to explore</span><span class="hint-line"></span></div>
+        </div>
+        <div class="moments-track" id="momentsTrack">
+          <figure class="moment m-tall"><img src="assets/demo/gaushala-3.jpg" alt="Entrance of a gaushala" loading="lazy"><figcaption><strong data-i18n="m1Title">The gaushala gate</strong><span data-i18n="m1Text">Where every cow is welcomed home.</span></figcaption></figure>
+          <figure class="moment m-wide"><img src="assets/demo/cow-village.jpg" alt="A villager hugging a calf" loading="lazy"><figcaption><strong data-i18n="m2Title">Bond of care</strong><span data-i18n="m2Text">Gentle hands, fresh fodder, clean water.</span></figcaption></figure>
+          <figure class="moment m-tall"><img src="assets/demo/elder-3.jpg" alt="An elderly woman sitting on a hillside" loading="lazy"><figcaption><strong data-i18n="m3Title">Wisdom of years</strong><span data-i18n="m3Text">Every elder deserves company and respect.</span></figcaption></figure>
+          <figure class="moment m-wide"><img src="assets/demo/langar-2.jpg" alt="People sitting together for a shared meal" loading="lazy"><figcaption><strong data-i18n="m4Title">One row, one meal</strong><span data-i18n="m4Text">No one is above, no one is below.</span></figcaption></figure>
+          <figure class="moment m-tall"><img src="assets/sadhu-05.jpg" alt="A sadhu in meditation" loading="lazy"><figcaption><strong data-i18n="m5Title">Silence of Girnar</strong><span data-i18n="m5Text">Humble seva for those who chose the path of tapasya.</span></figcaption></figure>
+          <figure class="moment m-wide"><img src="assets/demo/girnar-steps.jpg" alt="Pilgrims climbing the stone steps of Girnar" loading="lazy"><figcaption><strong data-i18n="m6Title">10,000 steps</strong><span data-i18n="m6Text">The sacred climb of Girnar, near Junagadh.</span></figcaption></figure>
+          <figure class="moment m-wide"><img src="assets/demo/elder-2.jpg" alt="An elderly woman walking towards a temple" loading="lazy"><figcaption><strong data-i18n="m7Title">Walking together</strong><span data-i18n="m7Text">No elder should walk alone.</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SADHUS ================= -->
+    <section class="sadhus section" id="sadhus">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="sadhuEyebrow">04 — Sadhus of Girnar</span>
+            <h2 data-i18n="sadhuTitle" data-split>Honouring the sadhus of <em>Girnar.</em></h2>
+          </div>
+          <p data-i18n="sadhuText">Girnar, near Junagadh in Gujarat, is a sacred mountain where sadhus have lived and practised for generations. We offer food, warm clothing in winter and help with medical needs — always with consent and respect.</p>
+        </div>
+        <div class="sadhu-grid">
+          <figure class="sadhu-card s-a"><img src="assets/sadhu-01.webp" alt="A Girnar sadhu seated at a shrine" loading="lazy"><figcaption>Girnar · 01</figcaption></figure>
+          <figure class="sadhu-card s-b"><img src="assets/sadhu-02.jpg" alt="A sadhu seated in meditation" loading="lazy"><figcaption>Girnar · 02</figcaption></figure>
+          <figure class="sadhu-card s-c"><img src="assets/sadhu-03.jpg" alt="A sadhu holding long matted locks" loading="lazy"><figcaption>Girnar · 03</figcaption></figure>
+          <figure class="sadhu-card s-d"><img src="assets/sadhu-06.jpg" alt="A sadhu in profile during a ritual" loading="lazy"><figcaption>Girnar · 04</figcaption></figure>
+          <figure class="sadhu-card s-e"><img src="assets/sadhu-04.jpg" alt="A seated sadhu wearing rudraksha beads" loading="lazy"><figcaption>Girnar · 05</figcaption></figure>
+          <figure class="sadhu-card s-f"><img src="assets/sadhu-05.jpg" alt="A sadhu in meditation with rudraksha beads" loading="lazy"><figcaption>Girnar · 06</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NEW: IMPACT CALCULATOR ================= -->
+    <section class="impact section" id="impact">
+      <div class="wrap impact-grid">
+        <div class="impact-copy">
+          <span class="eyebrow" data-i18n="impactEyebrow">05 — Your impact</span>
+          <h2 data-i18n="impactTitle" data-split>See what your gift <em>can do.</em></h2>
+          <p data-i18n="impactText">Move the slider to see how a gift could be used across our four paths of seva. These are planning estimates, shown to help you give with clarity.</p>
+
+          <div class="calc">
+            <div class="calc-top">
+              <span data-i18n="impactYouGive">You give</span>
+              <output class="calc-amount" id="calcAmount">₹1,100</output>
+            </div>
+            <input type="range" id="calcRange" min="100" max="25000" step="100" value="1100" aria-label="Gift amount">
+            <div class="calc-scale"><span>₹100</span><span>₹25,000</span></div>
+            <button class="btn btn-primary btn-block magnetic" type="button" id="calcDonate"><span data-i18n="impactCta">Give this amount</span><span class="btn-icon">↗</span></button>
+          </div>
+        </div>
+
+        <div class="impact-cards">
+          <div class="impact-card">
+            <div class="ic-icon">🐄</div>
+            <strong class="ic-num" id="impCow">0</strong>
+            <span data-i18n="impCow">days of fodder for a cow</span>
+          </div>
+          <div class="impact-card">
+            <div class="ic-icon">🍲</div>
+            <strong class="ic-num" id="impMeal">0</strong>
+            <span data-i18n="impMeal">hot meals served</span>
+          </div>
+          <div class="impact-card">
+            <div class="ic-icon">🧣</div>
+            <strong class="ic-num" id="impBlanket">0</strong>
+            <span data-i18n="impBlanket">winter blankets for sadhus</span>
+          </div>
+          <div class="impact-card">
+            <div class="ic-icon">💊</div>
+            <strong class="ic-num" id="impMed">0</strong>
+            <span data-i18n="impMed">days of medicine for an elder</span>
+          </div>
+          <p class="impact-note" data-i18n="impactNote">Estimates: ₹60 per cow-day of fodder, ₹40 per meal, ₹350 per blanket, ₹80 per elder-day of medicine.</p>
+        </div>
+      </div>
+
+      <div class="wrap goals">
+        <div class="goal"><strong data-count="500" data-suffix="+">0</strong><span data-i18n="goal1">cows to shelter — year-one goal</span></div>
+        <div class="goal"><strong data-count="50">0</strong><span data-i18n="goal2">elders to care for — year-one goal</span></div>
+        <div class="goal"><strong data-count="1" data-suffix="L+">0</strong><span data-i18n="goal3">meals to serve — year-one goal</span></div>
+        <div class="goal"><strong data-count="300" data-suffix="+">0</strong><span data-i18n="goal4">sadhus to reach each winter</span></div>
+      </div>
+    </section>
+
+    <!-- ================= ACCOUNTABILITY ================= -->
+    <section class="trust section" id="transparency">
+      <div class="wrap trust-grid">
+        <div class="trust-photo reveal-img">
+          <img src="assets/demo/girnar-steps.jpg" alt="Stone steps winding up Girnar" loading="lazy">
+          <span class="trust-badge"><strong>100%</strong><span data-i18n="trustBadge">of every report, published</span></span>
+        </div>
+        <div class="trust-copy">
+          <span class="eyebrow light" data-i18n="beliefEyebrow">06 — What guides us</span>
+          <h2 data-i18n="beliefTitle" data-split>Trust should be <em>visible.</em></h2>
+          <p data-i18n="beliefText">Trust is built by showing what was done, what it cost and what was learned. Every rupee will be accounted for and every report published.</p>
+          <ul class="principles">
+            <li><span>01</span><div><strong data-i18n="principle1Title">Dignity first</strong><small data-i18n="principle1Text">Respect, safety and consent for every person and animal in our care.</small></div></li>
+            <li><span>02</span><div><strong data-i18n="principle2Title">Clear reporting</strong><small data-i18n="principle2Text">Verified activities and financial information, published regularly.</small></div></li>
+            <li><span>03</span><div><strong data-i18n="principle3Title">Responsible use</strong><small data-i18n="principle3Text">Funds used only for approved charitable purposes.</small></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NEW: VOLUNTEER + ROADMAP ================= -->
+    <section class="volunteer section" id="volunteer">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="volEyebrow">07 — Join the seva</span>
+            <h2 data-i18n="volTitle" data-split>Give your time, <em>change a life.</em></h2>
+          </div>
+          <p data-i18n="volText">Money helps, but hands help too. Here is the road ahead — and a place for you on it.</p>
+        </div>
+
+        <div class="vol-grid">
+          <ol class="roadmap">
+            <span class="roadmap-line" aria-hidden="true"><span id="roadmapFill"></span></span>
+            <li><span class="rm-dot"></span><small data-i18n="rm1When">Phase 1</small><strong data-i18n="rm1Title">Trust registration</strong><p data-i18n="rm1Text">Legal setup, bank account and compliance completed first.</p></li>
+            <li><span class="rm-dot"></span><small data-i18n="rm2When">Phase 2</small><strong data-i18n="rm2Title">Anna Seva begins</strong><p data-i18n="rm2Text">Weekly meal drives and a winter blanket drive on Girnar.</p></li>
+            <li><span class="rm-dot"></span><small data-i18n="rm3When">Phase 3</small><strong data-i18n="rm3Title">Gaushala opens</strong><p data-i18n="rm3Text">Shelter, fodder and a visiting veterinarian for rescued cows.</p></li>
+            <li><span class="rm-dot"></span><small data-i18n="rm4When">Phase 4</small><strong data-i18n="rm4Title">Vrudhashram home</strong><p data-i18n="rm4Text">A warm, dignified home for elders without family support.</p></li>
+          </ol>
+
+          <form class="vol-form" id="volForm" novalidate>
+            <h3 data-i18n="volFormTitle">Become a sevak</h3>
+            <p class="vol-form-sub" data-i18n="volFormSub">Tell us how you'd like to help. We'll reach out when seva begins.</p>
+            <div class="field"><input id="vName" name="name" type="text" placeholder=" " required autocomplete="name"><label for="vName" data-i18n="fName">Full name</label></div>
+            <div class="field"><input id="vPhone" name="phone" type="tel" placeholder=" " required inputmode="numeric" maxlength="10" autocomplete="tel"><label for="vPhone" data-i18n="fPhone">Mobile number</label></div>
+            <div class="field"><input id="vCity" name="city" type="text" placeholder=" " autocomplete="address-level2"><label for="vCity" data-i18n="fCity">City</label></div>
+            <div class="chips" role="group" aria-label="Areas of interest">
+              <label><input type="checkbox" name="area" value="gau" checked><span data-i18n="card1Title">Gau Seva</span></label>
+              <label><input type="checkbox" name="area" value="elder"><span data-i18n="card2Title">Vrudhashram</span></label>
+              <label><input type="checkbox" name="area" value="food"><span data-i18n="card3Title">Anna Seva</span></label>
+              <label><input type="checkbox" name="area" value="sadhu"><span data-i18n="card4Title">Sadhu Seva</span></label>
+            </div>
+            <button class="btn btn-dark btn-block magnetic" type="submit"><span data-i18n="volSubmit">Join as volunteer</span><span class="btn-icon">→</span></button>
+            <p class="form-msg" id="volMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DONATE ================= -->
+    <section class="donate section" id="donate">
+      <div class="donate-bg" aria-hidden="true"><img src="assets/demo/langar-2.jpg" alt=""></div>
+      <div class="wrap donate-inner">
+        <div class="donate-copy">
+          <span class="eyebrow light" data-i18n="supportEyebrow">08 — Support the seva</span>
+          <h2 data-i18n="supportTitle" data-split>Every gift is <em>a blessing.</em></h2>
+          <p data-i18n="supportText">Choose an amount and a cause. Pay by UPI, card or net banking — it takes less than a minute.</p>
+          <div class="raised">
+            <div class="raised-top"><span data-i18n="raisedLabel">Raised in demo mode</span><strong id="raisedTotal">₹0</strong></div>
+            <div class="raised-bar"><span id="raisedBar"></span></div>
+            <div class="raised-foot"><span><b id="raisedCount">0</b> <span data-i18n="raisedDonors">donations</span></span><span data-i18n="raisedGoal">Goal ₹5,00,000</span></div>
+          </div>
+        </div>
+
+        <div class="donate-card">
+          <span class="demo-tag" data-i18n="demoTag">Demo mode · no real money is charged</span>
+          <h3 data-i18n="panelTitle">Choose your gift</h3>
+          <div class="amount-grid" id="quickAmounts">
+            <button type="button" data-amount="101">₹101</button>
+            <button type="button" data-amount="251">₹251</button>
+            <button type="button" data-amount="501" class="is-active">₹501</button>
+            <button type="button" data-amount="1100">₹1,100</button>
+            <button type="button" data-amount="2100">₹2,100</button>
+            <button type="button" data-amount="5100">₹5,100</button>
+          </div>
+          <button class="btn btn-primary btn-block btn-lg magnetic" type="button" id="quickDonate"><span data-i18n="quickDonate">Donate ₹501</span><span class="btn-icon">↗</span></button>
+          <div class="pay-icons"><span>UPI</span><span>VISA</span><span>Mastercard</span><span>RuPay</span><span data-i18n="netbanking">Net banking</span></div>
+          <ul class="recent" id="recentList" aria-label="Recent demo donations"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta">
+      <div class="wrap cta-inner">
+        <h2 class="cta-title" data-i18n="contactTitle">Let's build something <em>meaningful.</em></h2>
+        <a href="mailto:hello@indiahelpinghands.org" class="btn btn-outline-light btn-lg magnetic"><span data-i18n="contactButton">Contact us</span><span class="btn-icon">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#home">
+          <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 39S7 29 7 17.5C7 11 15 7.5 21 14l3 3 3-3c6-6.5 14-3 14 3.5C41 29 24 39 24 39Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></span>
+          <span class="brand-copy"><strong>India Helping Hands</strong><small>SEVA · SHELTER · DIGNITY</small></span>
+        </a>
+        <p data-i18n="footerText">Seva for cows, elders, people in need and the sadhus of Girnar.</p>
+      </div>
+      <div class="footer-links"><strong data-i18n="footerExplore">Explore</strong><a href="#about" data-i18n="navAbout">About</a><a href="#programs" data-i18n="navPrograms">Our seva</a><a href="#moments" data-i18n="navMoments">Moments</a><a href="#sadhus" data-i18n="navSadhus">Sadhus of Girnar</a></div>
+      <div class="footer-links"><strong data-i18n="footerInvolved">Get involved</strong><a href="#impact" data-i18n="navImpact">Impact</a><a href="#volunteer" data-i18n="navVolunteer">Volunteer</a><a href="#donate" data-i18n="navDonate">Donate</a></div>
+      <div class="footer-links"><strong data-i18n="footerContact">Contact</strong><a href="mailto:hello@indiahelpinghands.org">hello@indiahelpinghands.org</a><span data-i18n="footerLocation">Junagadh, Gujarat, India</span></div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© <span id="year"></span> India Helping Hands</span>
+      <span data-i18n="footerLegal">Demo website · Payments are simulated · Photos: supplied &amp; Wikimedia Commons (demo use)</span>
+    </div>
+  </footer>
+
+  <!-- ================= MUSIC DOCK ================= -->
+  <div class="floating-controls">
+    <div class="music-dock" id="musicDock" data-playing="false">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <div class="music-copy"><strong>Aadesh</strong><small id="musicStatus" aria-live="polite">Starting…</small></div>
+      <button id="musicToggle" class="music-toggle" type="button" aria-label="Play devotional song" aria-pressed="false">
+        <svg class="mi-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z" fill="currentColor"/></svg>
+        <svg class="mi-pause" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M7 5h4v14H7zM14 5h4v14h-4z" fill="currentColor"/></svg>
+      </button>
+    </div>
+    <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <!-- ================= CHECKOUT MODAL (DEMO) ================= -->
+  <div class="checkout" id="checkout" role="dialog" aria-modal="true" aria-labelledby="coTitle" hidden>
+    <div class="co-backdrop" data-close-checkout></div>
+    <div class="co-panel">
+      <div class="co-head">
+        <div>
+          <span class="demo-tag" data-i18n="demoTag">Demo mode · no real money is charged</span>
+          <h3 id="coTitle" data-i18n="coTitle">Make a donation</h3>
+        </div>
+        <button class="co-close" type="button" data-close-checkout aria-label="Close">×</button>
+      </div>
+      <div class="co-progress"><span class="is-on" data-i18n="coStep1">Details</span><span data-i18n="coStep2">Payment</span><span data-i18n="coStep3">Done</span></div>
+
+      <!-- Step 1: details -->
+      <form class="co-step" id="coStep1" data-step="1" novalidate>
+        <label class="co-label" data-i18n="coAmount">Amount</label>
+        <div class="amount-grid amount-grid-sm" id="coAmounts">
+          <button type="button" data-amount="101">₹101</button>
+          <button type="button" data-amount="251">₹251</button>
+          <button type="button" data-amount="501">₹501</button>
+          <button type="button" data-amount="1100">₹1,100</button>
+          <button type="button" data-amount="2100">₹2,100</button>
+          <button type="button" data-amount="5100">₹5,100</button>
+        </div>
+        <div class="field field-money"><span class="rupee">₹</span><input id="coCustom" type="text" inputmode="numeric" placeholder=" " maxlength="7"><label for="coCustom" data-i18n="coCustom">Or enter any amount</label></div>
+
+        <label class="co-label" for="coCause" data-i18n="coCause">Cause</label>
+        <select id="coCause" class="select">
+          <option value="any" data-i18n="causeAny">Where it's needed most</option>
+          <option value="gau" data-i18n="card1Title">Gau Seva</option>
+          <option value="elder" data-i18n="card2Title">Vrudhashram</option>
+          <option value="food" data-i18n="card3Title">Anna Seva</option>
+          <option value="sadhu" data-i18n="card4Title">Sadhu Seva</option>
+        </select>
+
+        <div class="field-row">
+          <div class="field"><input id="coName" type="text" placeholder=" " autocomplete="name"><label for="coName" data-i18n="fName">Full name</label></div>
+          <div class="field"><input id="coPhone" type="tel" placeholder=" " inputmode="numeric" maxlength="10" autocomplete="tel"><label for="coPhone" data-i18n="fPhone">Mobile number</label></div>
+        </div>
+        <div class="field"><input id="coEmail" type="email" placeholder=" " autocomplete="email"><label for="coEmail" data-i18n="fEmail">Email (for receipt)</label></div>
+        <p class="form-msg error" id="coErr1" role="alert"></p>
+        <button class="btn btn-primary btn-block btn-lg" type="submit"><span id="coNextLabel">Continue to pay ₹501</span><span class="btn-icon">→</span></button>
+      </form>
+
+      <!-- Step 2: payment -->
+      <div class="co-step" id="coStep2" data-step="2" hidden>
+        <div class="co-summary"><span id="coSumCause">Where it's needed most</span><strong id="coSumAmount">₹501</strong><button type="button" class="text-btn" id="coBack" data-i18n="coEdit">Edit</button></div>
+        <div class="tabs" role="tablist">
+          <button role="tab" type="button" class="is-active" data-tab="upi" aria-selected="true">UPI</button>
+          <button role="tab" type="button" data-tab="card" aria-selected="false" data-i18n="tabCard">Card</button>
+          <button role="tab" type="button" data-tab="nb" aria-selected="false" data-i18n="netbanking">Net banking</button>
+        </div>
+
+        <div class="tab-panel" data-panel="upi">
+          <div class="upi-wrap">
+            <div class="upi-qr"><div id="qrCode"></div><small data-i18n="qrNote">Demo QR · scanning pays nothing</small></div>
+            <div class="upi-side">
+              <p class="upi-or" data-i18n="upiEnter">Enter your UPI ID</p>
+              <div class="field"><input id="upiId" type="text" placeholder=" " autocomplete="off" spellcheck="false"><label for="upiId">name@bank</label></div>
+              <div class="upi-apps"><button type="button" data-upi="@okaxis">@okaxis</button><button type="button" data-upi="@ybl">@ybl</button><button type="button" data-upi="@paytm">@paytm</button><button type="button" data-upi="@upi">@upi</button></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="card" hidden>
+          <div class="card-preview" id="cardPreview">
+            <div class="cp-face cp-front">
+              <div class="cp-top"><span class="cp-chip"></span><span class="cp-brand" id="cpBrand">CARD</span></div>
+              <div class="cp-num" id="cpNum">•••• •••• •••• ••••</div>
+              <div class="cp-bottom"><span id="cpName">YOUR NAME</span><span id="cpExp">MM/YY</span></div>
+            </div>
+            <div class="cp-face cp-back"><span class="cp-strip"></span><span class="cp-cvv" id="cpCvv">•••</span></div>
+          </div>
+          <div class="field"><input id="cardNum" type="text" inputmode="numeric" placeholder=" " maxlength="19" autocomplete="off"><label for="cardNum" data-i18n="cardNum">Card number</label></div>
+          <div class="field-row">
+            <div class="field"><input id="cardExp" type="text" inputmode="numeric" placeholder=" " maxlength="5" autocomplete="off"><label for="cardExp" data-i18n="cardExp">Expiry (MM/YY)</label></div>
+            <div class="field"><input id="cardCvv" type="password" inputmode="numeric" placeholder=" " maxlength="4" autocomplete="off"><label for="cardCvv">CVV</label></div>
+          </div>
+          <div class="field"><input id="cardName" type="text" placeholder=" " autocomplete="off"><label for="cardName" data-i18n="cardName">Name on card</label></div>
+          <p class="test-hint" data-i18n="cardHint">Test cards: 4111 1111 1111 1111 (success) · 4000 0000 0000 0002 (declined)</p>
+        </div>
+
+        <div class="tab-panel" data-panel="nb" hidden>
+          <div class="bank-grid" id="bankGrid">
+            <button type="button" data-bank="SBI">SBI</button>
+            <button type="button" data-bank="HDFC">HDFC</button>
+            <button type="button" data-bank="ICICI">ICICI</button>
+            <button type="button" data-bank="Axis">Axis</button>
+            <button type="button" data-bank="Kotak">Kotak</button>
+            <button type="button" data-bank="BoB">BoB</button>
+          </div>
+        </div>
+
+        <p class="form-msg error" id="coErr2" role="alert"></p>
+        <button class="btn btn-primary btn-block btn-lg" type="button" id="coPay"><span id="coPayLabel">Pay ₹501</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <p class="secure-note" data-i18n="secureNote">256-bit secure · simulated gateway · nothing is charged</p>
+      </div>
+
+      <!-- Processing / OTP -->
+      <div class="co-step" id="coProcessing" data-step="p" hidden>
+        <div class="processing">
+          <div class="spinner"><span></span></div>
+          <p class="proc-text" id="procText">Connecting to bank…</p>
+        </div>
+        <div class="otp" id="otpBox" hidden>
+          <p data-i18n="otpTitle">Enter the 6-digit OTP sent to your mobile</p>
+          <div class="otp-inputs" id="otpInputs">
+            <input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 1"><input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 2"><input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 3"><input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 4"><input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 5"><input type="text" inputmode="numeric" maxlength="1" aria-label="OTP digit 6">
+          </div>
+          <p class="test-hint" data-i18n="otpHint">Demo OTP: 123456</p>
+          <p class="form-msg error" id="otpErr" role="alert"></p>
+          <button class="btn btn-primary btn-block" type="button" id="otpSubmit" data-i18n="otpVerify">Verify &amp; pay</button>
+        </div>
+      </div>
+
+      <!-- Step 3: result -->
+      <div class="co-step" id="coResult" data-step="3" hidden>
+        <div class="result" id="resultBox">
+          <div class="result-icon" id="resultIcon"></div>
+          <h3 id="resultTitle">Thank you!</h3>
+          <p id="resultText"></p>
+          <dl class="receipt" id="receipt"></dl>
+          <div class="result-actions">
+            <button class="btn btn-dark" type="button" id="printReceipt" data-i18n="printReceipt">Download receipt</button>
+            <button class="btn btn-ghost-dark" type="button" id="coDone" data-i18n="coDone">Done</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/ScrollToPlugin.min.js"></script>
+  <script src="vendor/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
