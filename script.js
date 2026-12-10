@@ -10,6 +10,7 @@
 const SETTINGS = {
   song: "assets/DDG_Aadesh_feat__Aditya_Gadhvi.mp3",   // local copy (not uploaded to GitHub)
   youtubeId: "KnKAT44jSLU",                            // same song, used when the mp3 is missing
+  whatsapp: "919999999999",        // WhatsApp number with country code, no + or spaces (PLACEHOLDER — change me)
   goal: 500000,                     // demo fundraising goal (₹)
   storageKey: "ihh-demo-donations",
 };
@@ -47,7 +48,8 @@ pConnect:"Connecting to secure gateway…",pBank:"Contacting your bank…",pUpi:
 okTitle:"Thank you, {name}!",okText:"Your demo donation of ₹{a} ({cause}) was successful.",failTitle:"Payment failed",failText:"The demo bank declined this payment. No money was charged — please try another method.",tryAgain:"Try again",
 rTxn:"Transaction ID",rDate:"Date",rAmount:"Amount",rCause:"Cause",rMethod:"Method",rDonor:"Donor",rStatus:"Status",rStatusVal:"Success (demo)",
 toastThanks:"🙏 Dhanyavaad! Demo donation recorded.",justNow:"just now",minAgo:"{n} min ago",hrAgo:"{n} hr ago",dayAgo:"{n} d ago",
-musicPlaying:"Playing",musicPaused:"Paused",musicTap:"Tap to play",musicFail:"Song unavailable",musicPlay:"Play devotional song",musicPause:"Pause devotional song"
+musicPlaying:"Playing",musicPaused:"Paused",musicTap:"Tap to play",musicFail:"Song unavailable",musicPlay:"Play devotional song",musicPause:"Pause devotional song",
+waLabel:"WhatsApp us",waText:"Namaste! I visited the India Helping Hands website and would like to know more.",chatTitle:"Seva Sahayak",chatSub:"Usually replies instantly",chatPlaceholder:"Type your question…"
 },
 hi: {
 preSub:"सेवा · आश्रय · गरिमा",preEnter:"संगीत के साथ प्रवेश करें",
@@ -78,7 +80,40 @@ pConnect:"सुरक्षित गेटवे से जुड़ रहे
 okTitle:"धन्यवाद, {name}!",okText:"आपका ₹{a} का डेमो दान ({cause}) सफल रहा।",failTitle:"भुगतान असफल",failText:"डेमो बैंक ने यह भुगतान अस्वीकार कर दिया। कोई राशि नहीं कटी — कृपया दूसरा तरीका आज़माएँ।",tryAgain:"फिर से कोशिश करें",
 rTxn:"ट्रांज़ैक्शन ID",rDate:"तारीख",rAmount:"राशि",rCause:"सेवा",rMethod:"तरीका",rDonor:"दाता",rStatus:"स्थिति",rStatusVal:"सफल (डेमो)",
 toastThanks:"🙏 धन्यवाद! डेमो दान दर्ज हुआ।",justNow:"अभी",minAgo:"{n} मिनट पहले",hrAgo:"{n} घंटे पहले",dayAgo:"{n} दिन पहले",
-musicPlaying:"चल रहा है",musicPaused:"रुका हुआ",musicTap:"चलाने के लिए टैप करें",musicFail:"गीत उपलब्ध नहीं",musicPlay:"भक्ति गीत चलाएँ",musicPause:"भक्ति गीत रोकें"
+musicPlaying:"चल रहा है",musicPaused:"रुका हुआ",musicTap:"चलाने के लिए टैप करें",musicFail:"गीत उपलब्ध नहीं",musicPlay:"भक्ति गीत चलाएँ",musicPause:"भक्ति गीत रोकें",
+waLabel:"WhatsApp करें",waText:"नमस्ते! मैंने India Helping Hands की वेबसाइट देखी है और अधिक जानकारी चाहता/चाहती हूँ।",chatTitle:"सेवा सहायक",chatSub:"आमतौर पर तुरंत जवाब देता है",chatPlaceholder:"अपना सवाल लिखें…"
+},
+gu: {
+preSub:"સેવા · આશ્રય · ગરિમા",preEnter:"સંગીત સાથે પ્રવેશ કરો",
+navAbout:"અમારા વિશે",navPrograms:"અમારી સેવા",navMoments:"ઝલક",navSadhus:"ગિરનારના સાધુઓ",navImpact:"અસર",navVolunteer:"સ્વયંસેવક",navDonate:"દાન કરો",navCta:"દાન કરો",
+heroEyebrow:"ગુજરાત, ભારતથી એક સેવા પહેલ",heroTitle:"દરેક જીવની સેવા, <em>ગરિમા સાથે.</em>",heroText:"ગૌશાળામાં ગૌ-સેવા, વડીલો માટે પ્રેમભર્યું ઘર, જરૂરિયાતમંદો માટે ગરમ ભોજન અને ગિરનારના સાધુઓની નમ્ર સેવા — એક હૃદય, ચાર માર્ગ.",heroPrimary:"હમણાં દાન કરો",heroSecondary:"અમારી સેવા જુઓ",heroStat1:"સેવાના માર્ગ",heroStat2:"પારદર્શક અહેવાલ",heroStat3:"દિવસની સેવા, આયોજિત",
+introEyebrow:"01 — અમે કોણ છીએ",introTitle:"સેવાના નાના કાર્યો એક દિવસ અને એક જીવન બદલી શકે છે. અમે એમની સાથે ઊભા છીએ જેમને ઘણી વાર અવગણવામાં આવે છે — નિરાધાર ગૌવંશ, પરિવાર વિનાના વડીલો અને ભૂખ્યા લોકો.",introText:"દરેક કાર્યક્રમ આયોજન, બજેટ અને પ્રામાણિક અહેવાલના વચન સાથે શરૂ થાય છે. સેવા ઉપરથી આપેલી દયા નથી — ખભે ખભો મિલાવીને ઊભા રહેવું છે.",introLink:"સેવામાં જોડાઓ",quote:"સેવા માત્ર આપવું નથી. એ નક્કી કરવું છે કે આપણે એકબીજાની સાથે કેવી રીતે ઊભા રહીએ છીએ.",
+focusEyebrow:"02 — અમારી સેવા",focusTitle:"સેવાના ચાર માર્ગ, <em>એક જ ભાવના.</em>",focusText:"દરેક માર્ગ આયોજન, બજેટ અને પરિણામ બતાવવાની સ્પષ્ટ રીતથી શરૂ થાય છે.",
+card1Title:"ગૌ સેવા",card1Text:"ગાયો અને વાછરડાં માટે સુરક્ષિત આશ્રય: ઘાસચારો, સ્વચ્છ પાણી, છાંયો અને નિયમિત પશુ-ચિકિત્સા.",card2Title:"વૃદ્ધાશ્રમ",card2Text:"વડીલો માટે સન્માનભર્યું ઘર: આશ્રય, પૌષ્ટિક ભોજન, સાથ, દવાઓ અને રોજની મદદ.",card3Title:"અન્ન સેવા",card3Text:"જરૂરિયાતમંદો માટે ગરમ ભોજન, શિયાળાના કપડાં અને જરૂરી સામગ્રી — સન્માન સાથે, ભેદભાવ વિના.",card4Title:"સાધુ સેવા",card4Text:"ગિરનારના સાધુઓ માટે ભોજન, શિયાળામાં ધાબળા અને તબીબી મદદ — હંમેશા સંમતિથી.",cardGive:"આ સેવામાં આપો",
+momentsEyebrow:"03 — સેવાની ઝલક",momentsTitle:"જ્યાં સેવા <em>જીવંત બને છે.</em>",momentsText:"એ સ્થળો અને લોકોની એક ઝલક જેમના માટે અમારી સેવા છે — ગૌશાળાથી ગિરનારના પગથિયાં સુધી.",momentsHint:"જોવા માટે સ્ક્રોલ કરો",
+m1Title:"ગૌશાળાનો દરવાજો",m1Text:"જ્યાં દરેક ગાયનું ઘરમાં સ્વાગત છે.",m2Title:"સ્નેહનું બંધન",m2Text:"કોમળ હાથ, તાજો ઘાસચારો, સ્વચ્છ પાણી.",m3Title:"વર્ષોનું જ્ઞાન",m3Text:"દરેક વડીલ સાથ અને સન્માનના હકદાર છે.",m4Title:"એક પંગત, એક ભોજન",m4Text:"ન કોઈ ઉપર, ન કોઈ નીચે.",m5Title:"ગિરનારની શાંતિ",m5Text:"તપસ્યાનો માર્ગ પસંદ કરનારાઓની નમ્ર સેવા.",m6Title:"10,000 પગથિયાં",m6Text:"જૂનાગઢ પાસે ગિરનારની પવિત્ર ચઢાઈ.",m7Title:"સાથે સાથે ચાલીએ",m7Text:"કોઈ વડીલ એકલા ન ચાલે.",
+sadhuEyebrow:"04 — ગિરનારના સાધુઓ",sadhuTitle:"ગિરનારના <em>સાધુઓનું સન્માન.</em>",sadhuText:"ગુજરાતના જૂનાગઢ પાસે આવેલો ગિરનાર એક પવિત્ર પર્વત છે, જ્યાં પેઢીઓથી સાધુઓ રહે છે અને સાધના કરે છે. અમે ભોજન, શિયાળામાં ગરમ કપડાં અને તબીબી મદદ આપીએ છીએ — હંમેશા સંમતિ અને સન્માન સાથે.",
+impactEyebrow:"05 — તમારી અસર",impactTitle:"જુઓ તમારું દાન <em>શું કરી શકે છે.</em>",impactText:"સ્લાઇડર ખસેડીને જુઓ કે તમારું દાન અમારા ચાર સેવા માર્ગોમાં કેવી રીતે કામ આવી શકે. આ આયોજનના અંદાજ છે.",impactYouGive:"તમારું દાન",impactCta:"આ રકમનું દાન કરો",impCow:"દિવસ એક ગાયનો ઘાસચારો",impMeal:"ગરમ ભોજન",impBlanket:"સાધુઓ માટે ધાબળા",impMed:"દિવસ એક વડીલની દવા",impactNote:"અંદાજ: ₹60 પ્રતિ ગાય-દિવસ ઘાસચારો, ₹40 પ્રતિ ભોજન, ₹350 પ્રતિ ધાબળો, ₹80 પ્રતિ વડીલ-દિવસ દવા.",
+goal1:"ગાયોને આશ્રય — પહેલા વર્ષનું લક્ષ્ય",goal2:"વડીલોની સંભાળ — પહેલા વર્ષનું લક્ષ્ય",goal3:"ભોજન પીરસવું — પહેલા વર્ષનું લક્ષ્ય",goal4:"દર શિયાળે સાધુઓ સુધી પહોંચ",
+beliefEyebrow:"06 — અમારી પ્રેરણા",beliefTitle:"વિશ્વાસ <em>દેખાવો જોઈએ.</em>",beliefText:"વિશ્વાસ ત્યારે બને છે જ્યારે બતાવવામાં આવે કે શું કર્યું, કેટલો ખર્ચ થયો અને શું શીખ્યા. દરેક રૂપિયાનો હિસાબ અને દરેક અહેવાલ પ્રકાશિત થશે.",trustBadge:"દરેક અહેવાલ પ્રકાશિત",principle1Title:"ગરિમા સૌથી પહેલા",principle1Text:"અમારી સંભાળમાં દરેક વ્યક્તિ અને પશુ માટે સન્માન, સુરક્ષા અને સંમતિ.",principle2Title:"સ્પષ્ટ અહેવાલ",principle2Text:"ચકાસાયેલી પ્રવૃત્તિઓ અને નાણાકીય માહિતી, નિયમિત રીતે પ્રકાશિત.",principle3Title:"જવાબદાર ઉપયોગ",principle3Text:"નાણાંનો ઉપયોગ માત્ર માન્ય સેવાકીય હેતુઓ માટે.",
+volEyebrow:"07 — સેવામાં જોડાઓ",volTitle:"તમારો સમય આપો, <em>જીવન બદલો.</em>",volText:"પૈસા મદદ કરે છે, પણ હાથ પણ. આ રહ્યો આગળનો રસ્તો — અને તેમાં તમારી જગ્યા.",
+rm1When:"તબક્કો 1",rm1Title:"ટ્રસ્ટ નોંધણી",rm1Text:"પહેલા કાનૂની વ્યવસ્થા, બેંક ખાતું અને નિયમપાલન પૂર્ણ થશે.",rm2When:"તબક્કો 2",rm2Title:"અન્ન સેવાની શરૂઆત",rm2Text:"સાપ્તાહિક ભોજન વિતરણ અને ગિરનાર પર શિયાળામાં ધાબળા વિતરણ.",rm3When:"તબક્કો 3",rm3Title:"ગૌશાળાનો શુભારંભ",rm3Text:"બચાવેલી ગાયો માટે આશ્રય, ઘાસચારો અને પશુ-ચિકિત્સક.",rm4When:"તબક્કો 4",rm4Title:"વૃદ્ધાશ્રમ",rm4Text:"પરિવારના સહારા વિનાના વડીલો માટે એક પ્રેમભર્યું ઘર.",
+volFormTitle:"સેવક બનો",volFormSub:"કહો કે તમે કેવી રીતે મદદ કરવા માંગો છો. સેવા શરૂ થશે ત્યારે અમે સંપર્ક કરીશું.",fName:"પૂરું નામ",fPhone:"મોબાઇલ નંબર",fCity:"શહેર",fEmail:"ઇમેઇલ (રસીદ માટે)",volSubmit:"સ્વયંસેવક બનો",
+volOk:"🙏 આભાર, {name}! તમે સેવક યાદીમાં જોડાઈ ગયા છો.",volErrName:"કૃપા કરીને તમારું નામ લખો.",volErrPhone:"કૃપા કરીને સાચો 10 અંકનો મોબાઇલ નંબર લખો.",
+supportEyebrow:"08 — સેવામાં સહયોગ",supportTitle:"દરેક દાન <em>એક આશીર્વાદ છે.</em>",supportText:"રકમ અને સેવા પસંદ કરો. UPI, કાર્ડ અથવા નેટ બેન્કિંગથી ચુકવણી કરો — એક મિનિટથી પણ ઓછા સમયમાં.",raisedLabel:"ડેમોમાં એકત્રિત",raisedDonors:"દાન",raisedGoal:"લક્ષ્ય ₹5,00,000",
+demoTag:"ડેમો મોડ · કોઈ સાચી રકમ કપાતી નથી",panelTitle:"તમારું દાન પસંદ કરો",quickDonate:"₹{a} દાન કરો",netbanking:"નેટ બેન્કિંગ",
+contactTitle:"ચાલો, કંઈક <em>સાર્થક બનાવીએ.</em>",contactButton:"સંપર્ક કરો",
+footerText:"ગાય, વડીલો, જરૂરિયાતમંદ લોકો અને ગિરનારના સાધુઓની સેવા.",footerExplore:"જુઓ",footerInvolved:"જોડાઓ",footerContact:"સંપર્ક",footerLocation:"જૂનાગઢ, ગુજરાત, ભારત",footerLegal:"ડેમો વેબસાઇટ · ચુકવણી સિમ્યુલેટેડ છે · ફોટો: આપેલા અને વિકિમીડિયા કોમન્સ (ડેમો ઉપયોગ)",
+coTitle:"દાન કરો",coStep1:"વિગત",coStep2:"ચુકવણી",coStep3:"પૂર્ણ",coAmount:"રકમ",coCustom:"અથવા કોઈ પણ રકમ લખો",coCause:"સેવા",causeAny:"જ્યાં સૌથી વધુ જરૂર હોય",coNext:"₹{a} ચુકવણી માટે આગળ વધો",coEdit:"બદલો",tabCard:"કાર્ડ",
+qrNote:"ડેમો QR · સ્કેન કરવાથી ચુકવણી થતી નથી",upiEnter:"તમારું UPI ID લખો",cardNum:"કાર્ડ નંબર",cardExp:"સમાપ્તિ (MM/YY)",cardName:"કાર્ડ પરનું નામ",cardHint:"ટેસ્ટ કાર્ડ: 4111 1111 1111 1111 (સફળ) · 4000 0000 0000 0002 (અસ્વીકૃત)",
+coPay:"₹{a} ચુકવણી કરો",secureNote:"256-બિટ સુરક્ષિત · સિમ્યુલેટેડ ગેટવે · કોઈ રકમ કપાતી નથી",otpTitle:"તમારા મોબાઇલ પર મોકલેલો 6 અંકનો OTP લખો",otpHint:"ડેમો OTP: 123456",otpVerify:"ચકાસો અને ચુકવણી કરો",printReceipt:"રસીદ ડાઉનલોડ કરો",coDone:"પૂર્ણ",
+errAmount:"કૃપા કરીને ₹1 થી ₹10,00,000 વચ્ચેની રકમ પસંદ કરો.",errName:"કૃપા કરીને તમારું પૂરું નામ લખો.",errPhone:"કૃપા કરીને સાચો 10 અંકનો મોબાઇલ નંબર લખો.",errEmail:"કૃપા કરીને સાચો ઇમેઇલ લખો.",errUpi:"કૃપા કરીને સાચું UPI ID લખો, જેમ કે name@okaxis.",errCard:"કૃપા કરીને કાર્ડ નંબર તપાસો.",errExp:"કૃપા કરીને ભવિષ્યની સાચી સમાપ્તિ તારીખ લખો.",errCvv:"કૃપા કરીને સાચો CVV લખો.",errCardName:"કૃપા કરીને કાર્ડ પરનું નામ લખો.",errBank:"કૃપા કરીને તમારી બેંક પસંદ કરો.",errOtp:"ખોટો OTP. ડેમોમાં 123456 લખો.",
+pConnect:"સુરક્ષિત ગેટવે સાથે જોડાઈ રહ્યા છીએ…",pBank:"તમારી બેંકનો સંપર્ક થઈ રહ્યો છે…",pUpi:"તમારી UPI એપમાં વિનંતી સ્વીકારો…",pUpiAuto:"મંજૂરીની રાહ (ડેમોમાં આપમેળે મંજૂર)…",pRedirect:"{bank} નેટ બેન્કિંગ પર લઈ જઈ રહ્યા છીએ…",pAuth:"ચુકવણી અધિકૃત થઈ રહી છે…",pConfirm:"તમારું દાન પુષ્ટિ થઈ રહ્યું છે…",
+okTitle:"આભાર, {name}!",okText:"તમારું ₹{a}નું ડેમો દાન ({cause}) સફળ રહ્યું.",failTitle:"ચુકવણી નિષ્ફળ",failText:"ડેમો બેંકે આ ચુકવણી અસ્વીકાર કરી. કોઈ રકમ કપાઈ નથી — કૃપા કરીને બીજી રીત અજમાવો.",tryAgain:"ફરી પ્રયાસ કરો",
+rTxn:"ટ્રાન્ઝેક્શન ID",rDate:"તારીખ",rAmount:"રકમ",rCause:"સેવા",rMethod:"રીત",rDonor:"દાતા",rStatus:"સ્થિતિ",rStatusVal:"સફળ (ડેમો)",
+toastThanks:"🙏 આભાર! ડેમો દાન નોંધાયું.",justNow:"હમણાં",minAgo:"{n} મિનિટ પહેલાં",hrAgo:"{n} કલાક પહેલાં",dayAgo:"{n} દિવસ પહેલાં",
+musicPlaying:"વાગી રહ્યું છે",musicPaused:"અટકાવેલું",musicTap:"વગાડવા માટે ટેપ કરો",musicFail:"ગીત ઉપલબ્ધ નથી",musicPlay:"ભક્તિ ગીત વગાડો",musicPause:"ભક્તિ ગીત અટકાવો",
+waLabel:"WhatsApp કરો",waText:"નમસ્તે! મેં India Helping Handsની વેબસાઇટ જોઈ છે અને વધુ માહિતી જોઈએ છે.",chatTitle:"સેવા સહાયક",chatSub:"સામાન્ય રીતે તરત જવાબ આપે છે",chatPlaceholder:"તમારો પ્રશ્ન લખો…"
 }
 };
 
@@ -101,8 +136,10 @@ const isBot = /bot|crawl|spider|slurp|lighthouse|bingpreview|facebookexternalhit
 const animate = hasGSAP && !reduceMotion && !isBot;
 if (hasGSAP) gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
+const LANGS = ["hi", "gu", "en"];
 let lang = "hi";   // default language: Hindi (a visitor's own choice is remembered)
-try { if (localStorage.getItem("ihh-lang") === "en") lang = "en"; } catch (e) {}
+try { const saved = localStorage.getItem("ihh-lang"); if (LANGS.includes(saved)) lang = saved; } catch (e) {}
+const LOCALE = { hi: "hi-IN", gu: "gu-IN", en: "en-IN" };
 
 /* ------------------------------------------------------------------
    Text splitting (for GSAP reveals)
@@ -142,17 +179,18 @@ function splitHeadings() {
 /* ------------------------------------------------------------------
    Language
 ------------------------------------------------------------------- */
-const langToggle = $("#langToggle");
 function setLanguage(next, initial = false) {
   lang = next;
   try { localStorage.setItem("ihh-lang", next); } catch (e) {}
-  document.documentElement.lang = next === "hi" ? "hi" : "en";
+  document.documentElement.lang = next;
   document.body.classList.toggle("hindi", next === "hi");
+  document.body.classList.toggle("gujarati", next === "gu");
+  document.body.classList.toggle("indic", next !== "en");
   $$("[data-i18n]").forEach(el => {
     const v = copy[next][el.dataset.i18n];
     if (v !== undefined) el.innerHTML = v;
   });
-  langToggle.textContent = next === "en" ? "हिन्दी" : "English";
+  $$(".lang-switch button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === next)));
   splitHeadings();
   if (!initial) {
     setupWordScrub();
@@ -160,7 +198,7 @@ function setLanguage(next, initial = false) {
     if (hasGSAP) ScrollTrigger.refresh();
   }
 }
-langToggle.addEventListener("click", () => setLanguage(lang === "en" ? "hi" : "en"));
+$$(".lang-switch button").forEach(b => b.addEventListener("click", () => { if (b.dataset.lang !== lang) setLanguage(b.dataset.lang); }));
 
 /* ------------------------------------------------------------------
    Initial language + split
@@ -1072,7 +1110,7 @@ function finish(ok) {
     $("#resultText").textContent = t("okText", { a: fmt(co.amount), cause: causeLabel(co.cause) });
     const rows = [
       [t("rTxn"), txn],
-      [t("rDate"), now.toLocaleString(lang === "hi" ? "hi-IN" : "en-IN", { dateStyle: "medium", timeStyle: "short" })],
+      [t("rDate"), now.toLocaleString(LOCALE[lang], { dateStyle: "medium", timeStyle: "short" })],
       [t("rAmount"), "₹" + fmt(co.amount)],
       [t("rCause"), causeLabel(co.cause)],
       [t("rMethod"), co.methodLabel],
@@ -1170,7 +1208,243 @@ function refreshDynamicText() {
   $("#coSumCause").textContent = causeLabel(co.cause);
   Music.sync();
   renderRaised(false);
+  updateWhatsApp();
+  Chat.refresh();
 }
+
+/* ==================================================================
+   WHATSAPP BUTTON
+   ================================================================== */
+const waLink = () => "https://wa.me/" + SETTINGS.whatsapp + "?text=" + encodeURIComponent(t("waText"));
+function updateWhatsApp() { $("#waFab").href = waLink(); }
+updateWhatsApp();
+
+/* ==================================================================
+   CHATBOT — free FAQ assistant, runs fully in the browser (no AI/API)
+   ================================================================== */
+const BOT = {
+  en: {
+    hello: "Namaste! 🙏 I'm Seva Sahayak. Ask me about our seva, donating, volunteering or Girnar.",
+    quick: ["What do you do?", "How to donate?", "Volunteer", "Sadhus of Girnar", "Contact"],
+    fallback: "Sorry, I don't have an answer for that yet. Our team can help you on WhatsApp.",
+    actions: { donate: "Donate now", volunteer: "Volunteer form", whatsapp: "Chat on WhatsApp", seva: "See our seva", impact: "Impact calculator", hi: "हिन्दी", gu: "ગુજરાતી", en: "English" },
+    answers: {
+      greet: "Namaste! 🙏 How can I help you today?",
+      about: "India Helping Hands is a seva initiative from Junagadh, Gujarat. We work on four paths of seva:\n• Gau Seva — shelter, fodder and care for cows\n• Vrudhashram — a home for elders\n• Anna Seva — meals and essentials for people in need\n• Sadhu Seva — food, blankets and medical help for the sadhus of Girnar",
+      gau: "Gau Seva 🐄: a safe gaushala with fodder, clean water, shade and regular veterinary care for cows and calves. About ₹60 feeds one cow for a day.",
+      elder: "Vrudhashram 👵: a dignified home for elders without family support — shelter, meals, medicine and company. About ₹80 covers a day of medicine for one elder.",
+      food: "Anna Seva 🍲: hot meals, winter clothes and essentials for people in need, without discrimination. About ₹40 serves one hot meal.",
+      sadhu: "Girnar, near Junagadh, is a sacred mountain where sadhus have lived for generations. We offer food, warm blankets in winter (~₹350 each) and medical help — always with consent.",
+      donate: "You can donate by UPI, card or net banking — choose an amount and a cause.\n\nNote: this website is in demo mode, so no real money is charged.",
+      receipt: "After a demo payment you get an on-screen receipt you can download. Tax (80G) receipts will only be possible after the trust registration is complete.",
+      volunteer: "We'd love your help! 🙌 Fill the 'Become a sevak' form with your name, mobile and area of interest — we'll contact you when seva begins.",
+      contact: "📧 hello@indiahelpinghands.org\n📍 Junagadh, Gujarat, India\nOr message us directly on WhatsApp.",
+      trust: "Trust registration is in progress (Phase 1 of our roadmap). Every report and the use of every rupee will be published.",
+      impact: "₹100 ≈ 1–2 days of fodder for a cow, or 2 hot meals. ₹1,100 ≈ 27 meals or 3 winter blankets. Try the impact calculator to see more.",
+      music: "The devotional song plays from the player at the bottom-right. Tap ▶ / ❚❚ to play or pause it.",
+      lang: "Choose your language:",
+      thanks: "Dhanyavaad! 🙏 Anything else I can help with?",
+      bye: "Thank you for visiting. Jai Shri Krishna! 🙏",
+    },
+  },
+  hi: {
+    hello: "नमस्ते! 🙏 मैं सेवा सहायक हूँ। हमारी सेवा, दान, स्वयंसेवा या गिरनार के बारे में पूछिए।",
+    quick: ["आप क्या करते हैं?", "दान कैसे करें?", "स्वयंसेवक बनें", "गिरनार के साधु", "संपर्क"],
+    fallback: "माफ़ कीजिए, इसका जवाब अभी मेरे पास नहीं है। हमारी टीम WhatsApp पर आपकी मदद करेगी।",
+    actions: { donate: "अभी दान करें", volunteer: "स्वयंसेवक फ़ॉर्म", whatsapp: "WhatsApp पर बात करें", seva: "हमारी सेवा देखें", impact: "प्रभाव कैलकुलेटर", hi: "हिन्दी", gu: "ગુજરાતી", en: "English" },
+    answers: {
+      greet: "नमस्ते! 🙏 मैं आपकी क्या मदद कर सकता हूँ?",
+      about: "India Helping Hands जूनागढ़, गुजरात से एक सेवा पहल है। हमारे चार सेवा मार्ग हैं:\n• गौ सेवा — गायों के लिए आश्रय, चारा और देखभाल\n• वृद्धाश्रम — बुजुर्गों के लिए घर\n• अन्न सेवा — ज़रूरतमंदों के लिए भोजन\n• साधु सेवा — गिरनार के साधुओं के लिए भोजन, कंबल और चिकित्सा",
+      gau: "गौ सेवा 🐄: गायों और बछड़ों के लिए सुरक्षित गौशाला — चारा, स्वच्छ पानी, छाया और नियमित पशु-चिकित्सा। लगभग ₹60 में एक गाय का एक दिन का चारा।",
+      elder: "वृद्धाश्रम 👵: परिवार के सहारे से वंचित बुजुर्गों के लिए सम्मानजनक घर — आश्रय, भोजन, दवा और साथ। लगभग ₹80 में एक बुजुर्ग की एक दिन की दवा।",
+      food: "अन्न सेवा 🍲: ज़रूरतमंदों के लिए गरम भोजन, सर्दियों के कपड़े और आवश्यक सामग्री, बिना भेदभाव। लगभग ₹40 में एक गरम भोजन।",
+      sadhu: "जूनागढ़ के पास गिरनार एक पवित्र पर्वत है जहाँ पीढ़ियों से साधु रहते आए हैं। हम भोजन, सर्दियों में कंबल (~₹350 प्रति कंबल) और चिकित्सा सहायता देते हैं — हमेशा सहमति से।",
+      donate: "आप UPI, कार्ड या नेट बैंकिंग से दान कर सकते हैं — राशि और सेवा चुनें।\n\nध्यान दें: यह वेबसाइट डेमो मोड में है, इसलिए कोई असली राशि नहीं कटती।",
+      receipt: "डेमो भुगतान के बाद स्क्रीन पर रसीद मिलती है जिसे आप डाउनलोड कर सकते हैं। टैक्स (80G) रसीद ट्रस्ट पंजीकरण पूरा होने के बाद ही संभव होगी।",
+      volunteer: "आपका स्वागत है! 🙌 'सेवक बनें' फ़ॉर्म में अपना नाम, मोबाइल और रुचि भरें — सेवा शुरू होने पर हम संपर्क करेंगे।",
+      contact: "📧 hello@indiahelpinghands.org\n📍 जूनागढ़, गुजरात, भारत\nया सीधे WhatsApp पर संदेश भेजें।",
+      trust: "ट्रस्ट का पंजीकरण जारी है (हमारे रोडमैप का पहला चरण)। हर रिपोर्ट और हर रुपये का हिसाब प्रकाशित किया जाएगा।",
+      impact: "₹100 ≈ एक गाय का 1–2 दिन का चारा या 2 गरम भोजन। ₹1,100 ≈ 27 भोजन या 3 कंबल। और देखने के लिए प्रभाव कैलकुलेटर आज़माएँ।",
+      music: "भक्ति गीत नीचे-दाईं ओर के प्लेयर से चलता है। चलाने या रोकने के लिए ▶ / ❚❚ दबाएँ।",
+      lang: "अपनी भाषा चुनें:",
+      thanks: "धन्यवाद! 🙏 और कुछ मदद कर सकता हूँ?",
+      bye: "पधारने के लिए धन्यवाद। जय श्री कृष्ण! 🙏",
+    },
+  },
+  gu: {
+    hello: "નમસ્તે! 🙏 હું સેવા સહાયક છું. અમારી સેવા, દાન, સ્વયંસેવા કે ગિરનાર વિશે પૂછો.",
+    quick: ["તમે શું કરો છો?", "દાન કેવી રીતે કરવું?", "સ્વયંસેવક બનો", "ગિરનારના સાધુઓ", "સંપર્ક"],
+    fallback: "માફ કરશો, આનો જવાબ હજુ મારી પાસે નથી. અમારી ટીમ WhatsApp પર તમારી મદદ કરશે.",
+    actions: { donate: "હમણાં દાન કરો", volunteer: "સ્વયંસેવક ફોર્મ", whatsapp: "WhatsApp પર વાત કરો", seva: "અમારી સેવા જુઓ", impact: "અસર કેલ્ક્યુલેટર", hi: "हिन्दी", gu: "ગુજરાતી", en: "English" },
+    answers: {
+      greet: "નમસ્તે! 🙏 હું તમારી શું મદદ કરી શકું?",
+      about: "India Helping Hands જૂનાગઢ, ગુજરાતથી એક સેવા પહેલ છે. અમારા ચાર સેવા માર્ગ છે:\n• ગૌ સેવા — ગાયો માટે આશ્રય, ઘાસચારો અને સંભાળ\n• વૃદ્ધાશ્રમ — વડીલો માટે ઘર\n• અન્ન સેવા — જરૂરિયાતમંદો માટે ભોજન\n• સાધુ સેવા — ગિરનારના સાધુઓ માટે ભોજન, ધાબળા અને તબીબી મદદ",
+      gau: "ગૌ સેવા 🐄: ગાયો અને વાછરડાં માટે સુરક્ષિત ગૌશાળા — ઘાસચારો, સ્વચ્છ પાણી, છાંયો અને નિયમિત પશુ-ચિકિત્સા. આશરે ₹60માં એક ગાયનો એક દિવસનો ઘાસચારો.",
+      elder: "વૃદ્ધાશ્રમ 👵: પરિવારના સહારા વિનાના વડીલો માટે સન્માનભર્યું ઘર — આશ્રય, ભોજન, દવા અને સાથ. આશરે ₹80માં એક વડીલની એક દિવસની દવા.",
+      food: "અન્ન સેવા 🍲: જરૂરિયાતમંદો માટે ગરમ ભોજન, શિયાળાના કપડાં અને જરૂરી સામગ્રી, ભેદભાવ વિના. આશરે ₹40માં એક ગરમ ભોજન.",
+      sadhu: "જૂનાગઢ પાસે ગિરનાર એક પવિત્ર પર્વત છે જ્યાં પેઢીઓથી સાધુઓ રહે છે. અમે ભોજન, શિયાળામાં ધાબળા (~₹350 પ્રતિ ધાબળો) અને તબીબી મદદ આપીએ છીએ — હંમેશા સંમતિથી.",
+      donate: "તમે UPI, કાર્ડ કે નેટ બેન્કિંગથી દાન કરી શકો છો — રકમ અને સેવા પસંદ કરો.\n\nનોંધ: આ વેબસાઇટ ડેમો મોડમાં છે, તેથી કોઈ સાચી રકમ કપાતી નથી.",
+      receipt: "ડેમો ચુકવણી પછી સ્ક્રીન પર રસીદ મળે છે જે તમે ડાઉનલોડ કરી શકો છો. ટેક્સ (80G) રસીદ ટ્રસ્ટ નોંધણી પૂર્ણ થયા પછી જ શક્ય બનશે.",
+      volunteer: "તમારું સ્વાગત છે! 🙌 'સેવક બનો' ફોર્મમાં તમારું નામ, મોબાઇલ અને રસ ભરો — સેવા શરૂ થશે ત્યારે અમે સંપર્ક કરીશું.",
+      contact: "📧 hello@indiahelpinghands.org\n📍 જૂનાગઢ, ગુજરાત, ભારત\nઅથવા સીધો WhatsApp પર સંદેશ મોકલો.",
+      trust: "ટ્રસ્ટની નોંધણી ચાલુ છે (અમારા રોડમેપનો પહેલો તબક્કો). દરેક અહેવાલ અને દરેક રૂપિયાનો હિસાબ પ્રકાશિત કરવામાં આવશે.",
+      impact: "₹100 ≈ એક ગાયનો 1–2 દિવસનો ઘાસચારો અથવા 2 ગરમ ભોજન. ₹1,100 ≈ 27 ભોજન અથવા 3 ધાબળા. વધુ જોવા માટે અસર કેલ્ક્યુલેટર અજમાવો.",
+      music: "ભક્તિ ગીત નીચે જમણી બાજુના પ્લેયરથી વાગે છે. વગાડવા કે અટકાવવા ▶ / ❚❚ દબાવો.",
+      lang: "તમારી ભાષા પસંદ કરો:",
+      thanks: "આભાર! 🙏 બીજી કોઈ મદદ કરી શકું?",
+      bye: "પધારવા બદલ આભાર. જય શ્રી કૃષ્ણ! 🙏",
+    },
+  },
+};
+
+// Keywords (English, Hindi and Hinglish). Higher score wins.
+const INTENTS = [
+  { id: "greet", keys: ["નમસ્તે", "નમસ્કાર", "જય શ્રી કૃષ્ણ", "કેમ છો", "kem cho", "hi", "hello", "hey", "namaste", "namaskar", "jai shri krishna", "ram ram", "नमस्ते", "नमस्कार", "हेलो", "जय श्री कृष्ण", "राम राम"] },
+  { id: "about", keys: ["વિશે", "શું કરો", "કોણ", "સંસ્થા", "about", "who are you", "what do you do", "what is", "kya karte", "kaun", "organisation", "organization", "ngo", "seva kya", "बारे", "क्या करते", "कौन", "संस्था", "आप क्या"], actions: ["seva"] },
+  { id: "gau", keys: ["ગાય", "ગૌ", "ગૌશાળા", "વાછર", "ઘાસચાર", "gaushala", "cow", "gau", "gaushala", "goshala", "gaay", "gai", "calf", "fodder", "chara", "गाय", "गौ", "गौशाला", "बछड़", "चारा"], actions: ["donate"] , cause: "gau" },
+  { id: "elder", keys: ["વડીલ", "વૃદ્ધ", "વૃદ્ધાશ્રમ", "ઘરડા", "elder", "old age", "old people", "vrudh", "vridh", "vrudhashram", "vriddhashram", "buzurg", "budhe", "senior", "बुजुर्ग", "वृद्ध", "वृद्धाश्रम", "बूढ़"], actions: ["donate"], cause: "elder" },
+  { id: "food", keys: ["ભોજન", "અન્ન", "જમવા", "ખાવા", "ભૂખ", "food", "meal", "anna", "bhojan", "khana", "langar", "hunger", "bhook", "blanket clothes", "भोजन", "अन्न", "खाना", "भूख", "लंगर"], actions: ["donate"], cause: "food" },
+  { id: "sadhu", keys: ["સાધુ", "ગિરનાર", "જૂનાગઢ", "બાપુ", "ધાબળ", "sadhu", "girnar", "junagadh", "saint", "baba", "tapasya", "blanket", "kambal", "साधु", "गिरनार", "जूनागढ़", "बाबा", "कंबल"], actions: ["donate"], cause: "sadhu" },
+  { id: "donate", keys: ["દાન", "ચુકવણી", "પૈસા", "રૂપિયા આપ", "donate", "donation", "daan", "dan karna", "give money", "paisa", "pay", "payment", "upi", "card", "netbanking", "net banking", "contribute", "दान", "भुगतान", "पैसे", "पैसा", "यूपीआई"], actions: ["donate", "impact"] },
+  { id: "receipt", keys: ["રસીદ", "ટેક્સ", "receipt", "80g", "tax", "rasid", "raseed", "रसीद", "टैक्स"], actions: ["donate"] },
+  { id: "volunteer", keys: ["સ્વયંસેવક", "સેવક", "જોડા", "મદદ કરવી", "volunteer", "join", "sevak", "help karna", "kaam karna", "madad karna", "time dena", "जुड़", "सेवक", "स्वयंसेवक", "मदद करना"], actions: ["volunteer"] },
+  { id: "contact", keys: ["સંપર્ક", "ફોન", "નંબર", "ઇમેઇલ", "સરનામ", "ક્યાં", "contact", "phone", "number", "email", "mail", "call", "address", "location", "kahan", "where", "sampark", "whatsapp", "संपर्क", "फोन", "नंबर", "ईमेल", "पता", "कहाँ"], actions: ["whatsapp"] },
+  { id: "trust", keys: ["ટ્રસ્ટ", "નોંધણી", "વિશ્વાસ", "હિસાબ", "trust", "registered", "registration", "genuine", "legal", "transparent", "report", "हिसाब", "ट्रस्ट", "पंजीकरण", "रजिस्टर", "भरोसा"], actions: [] },
+  { id: "impact", keys: ["કેટલા", "અસર", "રૂપિયા", "impact", "kitna", "how much", "what can", "100 rupees", "₹", "rupee", "rupaye", "कितना", "प्रभाव", "रुपये"], actions: ["impact", "donate"] },
+  { id: "music", keys: ["ગીત", "સંગીત", "ભજન", "ગાયન", "song", "music", "gaana", "gana", "bhajan", "audio", "sound", "गीत", "गाना", "संगीत", "भजन"], actions: [] },
+  { id: "lang", keys: ["gujarati", "ગુજરાતી", "ભાષા", "हिंदी में", "गुजराती", "hindi", "english", "language", "bhasha", "हिंदी", "हिन्दी", "अंग्रेज़ी", "भाषा"], actions: [] },
+  { id: "thanks", keys: ["આભાર", "ધન્યવાદ", "thanks", "thank you", "dhanyavad", "dhanyawad", "shukriya", "ok thanks", "धन्यवाद", "शुक्रिया"], actions: [] },
+  { id: "bye", keys: ["આવજો", "bye", "goodbye", "alvida", "see you", "अलविदा"], actions: [] },
+];
+const QUICK_INTENTS = ["about", "donate", "volunteer", "sadhu", "contact"];
+
+function detectIntent(text) {
+  const q = " " + text.toLowerCase().replace(/[?!.,।]/g, " ").replace(/\s+/g, " ") + " ";
+  let best = null, bestScore = 0;
+  INTENTS.forEach(intent => {
+    let score = 0;
+    intent.keys.forEach(k => {
+      const ascii = /^[\x00-\x7f]+$/.test(k);
+      const hit = ascii ? q.includes(" " + k) : q.includes(k);   // ASCII keys match word starts
+      if (hit) score += k.length > 4 ? 2 : 1;
+    });
+    if (score > bestScore) { bestScore = score; best = intent; }
+  });
+  return best;
+}
+
+const Chat = {
+  fab: $("#chatFab"), panel: $("#chatPanel"), body: $("#chatBody"), quick: $("#chatQuick"),
+  form: $("#chatForm"), input: $("#chatInput"), badge: $("#chatBadge"),
+  open: false, started: false,
+  L() { return BOT[lang] || BOT.en; },
+
+  toggle(force) {
+    this.open = force ?? !this.open;
+    this.fab.setAttribute("aria-expanded", String(this.open));
+    $(".cf-open", this.fab).toggleAttribute("hidden", this.open);
+    $(".cf-close", this.fab).toggleAttribute("hidden", !this.open);
+    this.badge.hidden = true;
+    if (this.open) {
+      this.panel.hidden = false;
+      if (animate) gsap.fromTo(this.panel, { opacity: 0, y: 30, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" });
+      if (!this.started) { this.started = true; this.botSay(this.L().hello, [], 300); }
+      this.renderQuick();
+      if (finePointer) setTimeout(() => this.input.focus(), 200);
+    } else if (animate) {
+      gsap.to(this.panel, { opacity: 0, y: 20, scale: 0.95, duration: 0.25, ease: "power2.in", onComplete: () => { this.panel.hidden = true; } });
+    } else this.panel.hidden = true;
+  },
+
+  add(text, who, actions = []) {
+    const m = document.createElement("div");
+    m.className = "msg " + who;
+    m.textContent = text;
+    if (actions.length) {
+      const row = document.createElement("div");
+      row.className = "msg-actions";
+      actions.forEach(a => row.append(this.actionButton(a)));
+      m.append(row);
+    }
+    this.body.append(m);
+    if (animate) gsap.from(m, { y: 14, opacity: 0, duration: 0.35, ease: "power2.out" });
+    this.body.scrollTop = this.body.scrollHeight;
+  },
+
+  actionButton(a) {
+    const label = this.L().actions[a.type];
+    if (a.type === "whatsapp") {
+      const link = document.createElement("a");
+      link.href = waLink(); link.target = "_blank"; link.rel = "noopener"; link.textContent = label;
+      return link;
+    }
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = label;
+    b.addEventListener("click", () => {
+      if (a.type === "donate") { this.toggle(false); openCheckout({ cause: a.cause }); }
+      else if (LANGS.includes(a.type)) setLanguage(a.type);
+      else {
+        const target = { volunteer: "#volunteer", seva: "#programs", impact: "#impact" }[a.type];
+        if (window.innerWidth < 720) this.toggle(false);
+        scrollToTarget($(target));
+      }
+    });
+    return b;
+  },
+
+  botSay(text, actions = [], delay = 650) {
+    const typing = document.createElement("div");
+    typing.className = "typing";
+    typing.innerHTML = "<i></i><i></i><i></i>";
+    this.body.append(typing);
+    this.body.scrollTop = this.body.scrollHeight;
+    setTimeout(() => { typing.remove(); this.add(text, "bot", actions); }, delay);
+  },
+
+  reply(text) {
+    const intent = detectIntent(text);
+    const L = this.L();
+    if (!intent) { this.botSay(L.fallback, [{ type: "whatsapp" }]); return; }
+    const actions = (intent.actions || []).map(type => ({ type, cause: intent.cause }));
+    if (intent.id === "lang") {
+      this.botSay(L.answers.lang, LANGS.filter(x => x !== lang).map(type => ({ type })));
+      return;
+    }
+    this.botSay(L.answers[intent.id], actions);
+  },
+
+  send(text) {
+    text = text.trim();
+    if (!text) return;
+    this.add(text, "me");
+    this.reply(text);
+  },
+
+  renderQuick() {
+    this.quick.innerHTML = "";
+    this.L().quick.forEach((label, i) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = label;
+      b.addEventListener("click", () => {
+        this.add(label, "me");
+        const intent = INTENTS.find(x => x.id === QUICK_INTENTS[i]);
+        const actions = (intent.actions || []).map(type => ({ type, cause: intent.cause }));
+        this.botSay(this.L().answers[intent.id], actions);
+      });
+      this.quick.append(b);
+    });
+  },
+
+  refresh() {
+    this.input.placeholder = t("chatPlaceholder");
+    this.renderQuick();
+  },
+};
+Chat.fab.addEventListener("click", () => Chat.toggle());
+$("#chatClose").addEventListener("click", () => Chat.toggle(false));
+Chat.form.addEventListener("submit", e => { e.preventDefault(); Chat.send(Chat.input.value); Chat.input.value = ""; });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && Chat.open && co.el.hidden) Chat.toggle(false); });
+Chat.refresh();
 
 /* ==================================================================
    Boot

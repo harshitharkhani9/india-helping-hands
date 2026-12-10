@@ -1,6 +1,6 @@
 # India Helping Hands — Seva Website (local demo)
 
-A modern, bilingual (English / Hindi), fully responsive single-page site with GSAP animations,
+A modern, trilingual (Hindi default / Gujarati / English), fully responsive single-page site with GSAP animations,
 background devotional music and a **fake (demo) payment gateway**. Built to run locally only.
 
 ## Run locally
@@ -17,6 +17,20 @@ Works offline except for the Google Fonts.
 - It starts on load where the browser allows it. Most browsers block sound until the first
   click, so the preloader ends with an **"Enter with music"** button; any click/tap/key also
   starts it. The dock in the bottom-right corner plays/pauses it.
+
+## Languages
+
+Hindi is the default. The हि / ગુ / EN switch in the header changes the language, and the
+choice is remembered on that device. All text lives in the `copy` object in `script.js`
+(`hi`, `gu`, `en`).
+
+## WhatsApp button and chatbot
+
+- WhatsApp: set the number in `SETTINGS.whatsapp` at the top of `script.js` (country code,
+  no `+` or spaces). It is a placeholder (`919999999999`) until you change it.
+- Chatbot ("Seva Sahayak"): free FAQ bot that runs in the browser — no AI, no API key.
+  Answers and keywords are in `BOT` and `INTENTS` in `script.js`. Unknown questions are
+  sent to WhatsApp.
 
 ## Demo payment
 
